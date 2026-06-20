@@ -1,0 +1,15 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/g++",
+      "-c",
+      "-std=c++17",
+      "-o",
+      "snake",
+      "snake.cpp"
+    ],
+    "directory": "/home/jarvis/gagan/d drive/Dev/GAMEDEV/snake",
+    "file": "/home/jarvis/gagan/d drive/Dev/GAMEDEV/snake/snake.cpp",
+    "output": "/home/jarvis/gagan/d drive/Dev/GAMEDEV/snake/snake"
+  }
+]
